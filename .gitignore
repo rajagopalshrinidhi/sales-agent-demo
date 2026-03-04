@@ -1,0 +1,14 @@
+.env
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+dist/
+.DS_Store
+.coverage
+coverage/
+coverage-report/
+*.egg-info/
